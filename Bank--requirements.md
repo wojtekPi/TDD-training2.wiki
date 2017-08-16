@@ -14,6 +14,7 @@ Next Requiremnts:
 - from account in currency A
 - moneyToTransfer defined in currency A
 - to account in any currency
+ Exchange service should be called to provide proper amounts.
 2. When exchange service not set and payment is in different currencies, then NullPointerException should  be thrown.
 
 
