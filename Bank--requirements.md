@@ -9,7 +9,7 @@ Next improvements:
 1. I want to have different Currencies (on account and in transfer money method) transferMoney(Account,Account,Instrument)
 2. Should throw IllegalArgumentException when incorrect currencies
 
-Next Requiremnts:
+Next Requirements:
 1. Should be possible to transfer money:
 - from account in currency A
 - moneyToTransfer defined in currency A
@@ -17,7 +17,7 @@ Next Requiremnts:
  Exchange service should be called to provide proper amounts.
 2. When exchange service not set and payment is in different currencies, then NullPointerException should  be thrown.
 
-Next Requiremnts:
+Next Requirements:
 1. Should be possible to transfer money:
 - from account in currency A
 - moneyToTransfer defined in currency B
