@@ -10,5 +10,10 @@ Next improvements:
 2. Should throw IllegalArgumentException when incorrect currencies
 
 Next Requiremnts:
-1. Should Be possible to  transfer money in different currencies
+1. Should be possible to transfer money:
+- from account in currency A
+- moneyToTransfer defined in currency A
+- to account in any currency
+2. When exchange service not set and payment is in different currencies, then NullPointerException should  be thrown.
+
 
