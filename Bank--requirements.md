@@ -17,4 +17,12 @@ Next Requiremnts:
  Exchange service should be called to provide proper amounts.
 2. When exchange service not set and payment is in different currencies, then NullPointerException should  be thrown.
 
+Next Requiremnts:
+1. Should be possible to transfer money:
+- from account in currency A
+- moneyToTransfer defined in currency B
+- to account in any currency (C)
+ Exchange service should be called to provide proper amounts.
+
+
 
